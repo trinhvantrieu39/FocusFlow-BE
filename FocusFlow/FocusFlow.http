@@ -1,0 +1,6 @@
+@FocusFlow_HostAddress = http://localhost:5291
+
+GET {{FocusFlow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
